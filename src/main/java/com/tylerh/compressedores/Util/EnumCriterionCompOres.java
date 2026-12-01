@@ -11,7 +11,7 @@ public enum EnumCriterionCompOres implements IStringSerializable
     CLAY(5,"clay","Clay"),
     COAL(6,"coal","Coal"),
     COBBLE(7,"cobble","Cobblestone"),
-    DEEPSLATE(8,"deepslate","Deepslate"),
+    DEEPSLATE(8,"deepslate","Cobbled Deepslate"),
     DIAMOND(9,"diamond","Diamond"),
     DIORITE(10,"diorite","Diorite"),
     DIRT(11,"dirt","Dirt"),

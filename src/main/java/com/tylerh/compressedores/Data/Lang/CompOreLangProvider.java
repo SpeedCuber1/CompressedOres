@@ -25,159 +25,162 @@ public class CompOreLangProvider extends LanguageProvider
         {
             for(EnumLevel level : EnumLevel.values())
             {
+                String displayName;
                 if(level.getMetadata() == 0)
                 {
+                    displayName = level.getDisplay() + " " + ores.getDisplay();
                     switch (ores.getDisplay())
                     {
                         case "Amethyst" -> {
-                            add(ModInfo.amethystBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.amethystBlocks[0], displayName);
                         }
                         case "Andesite" -> {
-                            add(ModInfo.andesiteBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.andesiteBlocks[0], displayName);
                         }
                         case "Basalt" -> {
-                            add(ModInfo.basaltBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.basaltBlocks[0], displayName);
                         }
                         case "Blackstone" -> {
-                            add(ModInfo.blackstoneBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.blackstoneBlocks[0], displayName);
                         }
                         case "Calcite" -> {
-                            add(ModInfo.calciteBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.calciteBlocks[0], displayName);
                         }
                         case "Clay" -> {
-                            add(ModInfo.clayBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.clayBlocks[0], displayName);
                         }
                         case "Coal" -> {
-                            add(ModInfo.coalBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.coalBlocks[0], displayName);
                         }
                         case "Cobblestone" -> {
-                            add(ModInfo.cobbleBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.cobbleBlocks[0], displayName);
                         }
-                        case "Deepslate" -> {
-                            add(ModInfo.deepslateCobbleBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " Cobbled " + ores.getDisplay());
+                        case "Cobbled Deepslate" -> {
+                            add(ModInfo.deepslateCobbleBlocks[0],displayName);
                         }
                         case "Diamond" -> {
-                            add(ModInfo.diamondBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.diamondBlocks[0], displayName);
                         }
                         case "Diorite" -> {
-                            add(ModInfo.dioriteBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.dioriteBlocks[0], displayName);
                         }
                         case "Dirt" -> {
-                            add(ModInfo.dirtBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.dirtBlocks[0], displayName);
                         }
                         case "Emerald" -> {
-                            add(ModInfo.emeraldBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.emeraldBlocks[0], displayName);
                         }
                         case "End Stone" -> {
-                            add(ModInfo.endStoneBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.endStoneBlocks[0], displayName);
                         }
                         case "Gold" -> {
-                            add(ModInfo.goldBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.goldBlocks[0], displayName);
                         }
                         case "Granite" -> {
-                            add(ModInfo.graniteBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.graniteBlocks[0], displayName);
                         }
                         case "Gravel" -> {
-                            add(ModInfo.gravelBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.gravelBlocks[0], displayName);
                         }
                         case "Iron" -> {
-                            add(ModInfo.ironBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.ironBlocks[0], displayName);
                         }
                         case "Lapis" -> {
-                            add(ModInfo.lapisBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.lapisBlocks[0], displayName);
                         }
                         case "Netherrack" -> {
-                            add(ModInfo.netherrackBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.netherrackBlocks[0], displayName);
                         }
                         case "Quartz" -> {
-                            add(ModInfo.quartzBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.quartzBlocks[0], displayName);
                         }
                         case "Redstone" -> {
-                            add(ModInfo.redstoneBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.redstoneBlocks[0], displayName);
                         }
                         case "Sand" -> {
-                            add(ModInfo.sandBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.sandBlocks[0], displayName);
                         }
                         case "Tuff" -> {
-                            add(ModInfo.tuffBlocks[0],EnumLevel.byMetadata(0).getDisplay() + " " + ores.getDisplay());
+                            add(ModInfo.tuffBlocks[0], displayName);
                         }
                     }
                 }
                 else
                 {
+                    displayName = level.getDisplay() + " Compressed " + ores.getDisplay();
                     switch (ores.getDisplay())
                     {
                         case "Amethyst" -> {
-                            add(ModInfo.amethystBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.amethystBlocks[level.getMetadata()], displayName);
                         }
                         case "Andesite" -> {
-                            add(ModInfo.andesiteBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.andesiteBlocks[level.getMetadata()], displayName);
                         }
                         case "Basalt" -> {
-                            add(ModInfo.basaltBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.basaltBlocks[level.getMetadata()], displayName);
                         }
                         case "Blackstone" -> {
-                            add(ModInfo.blackstoneBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.blackstoneBlocks[level.getMetadata()], displayName);
                         }
                         case "Calcite" -> {
-                            add(ModInfo.calciteBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.calciteBlocks[level.getMetadata()], displayName);
                         }
                         case "Clay" -> {
-                            add(ModInfo.clayBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.clayBlocks[level.getMetadata()], displayName);
                         }
                         case "Coal" -> {
-                            add(ModInfo.coalBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.coalBlocks[level.getMetadata()], displayName);
                         }
                         case "Cobblestone" -> {
-                            add(ModInfo.cobbleBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.cobbleBlocks[level.getMetadata()], displayName);
                         }
-                        case "Deepslate" -> {
-                            add(ModInfo.deepslateCobbleBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed Cobbled " + ores.getDisplay());
+                        case "Cobbled Deepslate" -> {
+                            add(ModInfo.deepslateCobbleBlocks[level.getMetadata()],displayName);
                         }
                         case "Diamond" -> {
-                            add(ModInfo.diamondBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.diamondBlocks[level.getMetadata()], displayName);
                         }
                         case "Diorite" -> {
-                            add(ModInfo.dioriteBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.dioriteBlocks[level.getMetadata()], displayName);
                         }
                         case "Dirt" -> {
-                            add(ModInfo.dirtBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.dirtBlocks[level.getMetadata()], displayName);
                         }
                         case "Emerald" -> {
-                            add(ModInfo.emeraldBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.emeraldBlocks[level.getMetadata()], displayName);
                         }
                         case "End Stone" -> {
-                            add(ModInfo.endStoneBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.endStoneBlocks[level.getMetadata()], displayName);
                         }
                         case "Gold" -> {
-                            add(ModInfo.goldBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.goldBlocks[level.getMetadata()], displayName);
                         }
                         case "Granite" -> {
-                            add(ModInfo.graniteBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.graniteBlocks[level.getMetadata()], displayName);
                         }
                         case "Gravel" -> {
-                            add(ModInfo.gravelBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.gravelBlocks[level.getMetadata()], displayName);
                         }
                         case "Iron" -> {
-                            add(ModInfo.ironBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.ironBlocks[level.getMetadata()], displayName);
                         }
                         case "Lapis" -> {
-                            add(ModInfo.lapisBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.lapisBlocks[level.getMetadata()], displayName);
                         }
                         case "Netherrack" -> {
-                            add(ModInfo.netherrackBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.netherrackBlocks[level.getMetadata()], displayName);
                         }
                         case "Quartz" -> {
-                            add(ModInfo.quartzBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.quartzBlocks[level.getMetadata()], displayName);
                         }
                         case "Redstone" -> {
-                            add(ModInfo.redstoneBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.redstoneBlocks[level.getMetadata()], displayName);
                         }
                         case "Sand" -> {
-                            add(ModInfo.sandBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.sandBlocks[level.getMetadata()], displayName);
                         }
                         case "Tuff" -> {
-                            add(ModInfo.tuffBlocks[level.getMetadata()],EnumLevel.byMetadata(level.getMetadata()).getDisplay() + " Compressed " + ores.getDisplay());
+                            add(ModInfo.tuffBlocks[level.getMetadata()], displayName);
                         }
                     }
                 }
@@ -187,25 +190,22 @@ public class CompOreLangProvider extends LanguageProvider
     private void addAdvancementCreativeTab()
     {
         //Advancements
-        add("compressedores.root","Compressed Ores");
-        add("compressedores.root.desc","Start Collecting Resources");
-        add("compressedores.craftcompressed","Small Step of the Journey");
-        add("compressedores.craftcompressed.desc","Craft a Compressed Block");
-        add("compressedores.craftdouble","Double Down");
-        add("compressedores.craftdouble.desc","Reach Compression Level 2");
-        add("compressedores.crafttriple","Triple Threat");
-        add("compressedores.crafttriple.desc","Reach Compression Level 3");
-        add("compressedores.craftquadruple","Quad-Core");
-        add("compressedores.craftquadruple.desc","Reach Compression Level 4");
-        add("compressedores.craftquintuple","Quintessential Quandary");
-        add("compressedores.craftquintuple.desc","Reach Compression Level 5");
-        add("compressedores.craftsextuple","Six-Pack");
-        add("compressedores.craftsextuple.desc","Reach Compression Level 6");
-        add("compressedores.craftseptuple","Seven Really is the Luckiest Number");
-        add("compressedores.craftseptuple.desc","Reach Compression Level 7");
-        add("compressedores.craftoctuple","Compression Master");
-        add("compressedores.craftoctuple.desc","Reach Top Compression Level");
+        createKey("compressedores.root","Compressed Ores","Start Collecting Resources");
+        createKey("compressedores.craftcompressed","Small Step of the Journey","Craft a Compressed Block");
+        createKey("compressedores.craftdouble","Double Down","Reach Compression Level 2");
+        createKey("compressedores.crafttriple","Triple Threat","Reach Compression Level 3");
+        createKey("compressedores.craftquadruple","Quad-Core","Reach Compression Level 4");
+        createKey("compressedores.craftquintuple","Quintessential Quandary","Reach Compression Level 5");
+        createKey("compressedores.craftsextuple","Six-Pack","Reach Compression Level 6");
+        createKey("compressedores.craftseptuple","Seven Really Is the Luckiest Number","Reach Compression Level 7");
+        createKey("compressedores.craftoctuple","Compression Master","Reach Top Compression Level");
         //Creative Tab
         add("itemgroup.compressedores","Compressed Ores");
+    }
+    private void createKey(String key,String name,String description)
+    {
+        String display = key + ".desc";
+        add(key,name);
+        add(display,description);
     }
 }
