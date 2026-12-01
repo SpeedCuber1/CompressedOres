@@ -2,29 +2,34 @@ package com.tylerh.compressedores.Util;
 
 public enum EnumLevel implements IStringSerializable
 {
-    COMPRESSED(0, "compressed"),
-    DOUBLE(1, "double"),
-    TRIPLE(2, "triple"),
-    QUADRUPLE(3, "quadruple"),
-    QUINTUPLE(4, "quintuple"),
-    SEXTUPLE(5, "sextuple"),
-    SEPTUPLE(6, "septuple"),
-    OCTUPLE(7, "octuple");
+    COMPRESSED(0, "compressed","Compressed"),
+    DOUBLE(1, "double","Double"),
+    TRIPLE(2, "triple","Triple"),
+    QUADRUPLE(3, "quadruple","Quadruple"),
+    QUINTUPLE(4, "quintuple","Quintuple"),
+    SEXTUPLE(5, "sextuple","Sextuple"),
+    SEPTUPLE(6, "septuple","Septuple"),
+    OCTUPLE(7, "octuple","Octuple");
 
     private static final EnumLevel[] META_LOOKUP = new EnumLevel[values().length];
     private final int meta;
     private final String name;
+    private final String display;
 
-    EnumLevel(int meta, String name)
+    EnumLevel(int meta, String name,String display)
     {
         this.meta = meta;
         this.name = name;
+        this.display = display;
     }
 
     public int getMetadata() {
         return this.meta;
     }
-
+    public String getDisplay()
+    {
+        return this.display;
+    }
     public static EnumLevel byMetadata(int meta) {
         if (meta < 0 || meta >= META_LOOKUP.length) {
             meta = 0;
