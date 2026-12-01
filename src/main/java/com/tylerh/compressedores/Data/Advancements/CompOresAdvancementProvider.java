@@ -46,7 +46,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion("Lapis", InventoryChangeTrigger.TriggerInstance.hasItems(Items.LAPIS_LAZULI))
                     .addCriterion("Quartz", InventoryChangeTrigger.TriggerInstance.hasItems(Items.QUARTZ))
                     .addCriterion("Redstone", InventoryChangeTrigger.TriggerInstance.hasItems(Items.REDSTONE))
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/root"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"root"));
             var craftCompressed = Advancement.Builder.advancement()
                     .display(BlockList.blockGoldCompressed.get(),Component.translatable("compressedores.craftcompressed"),Component.translatable("compressedores.craftcompressed.desc"),null,AdvancementType.TASK,true,true,false)
                     .requirements(AdvancementRequirements.Strategy.OR)
@@ -75,7 +75,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion(EnumCriterionCompOres.SAND.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockSandCompressed.get()))
                     .addCriterion(EnumCriterionCompOres.TUFF.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockTuffCompressed.get()))
                     .parent(root)
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/craftcompressed"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"craftcompressed"));
             var craftDouble = Advancement.Builder.advancement()
                     .display(BlockList.blockGoldDouble.get(),Component.translatable("compressedores.craftdouble"),Component.translatable("compressedores.craftdouble.desc"),null,AdvancementType.TASK,true,true,false)
                     .requirements(AdvancementRequirements.Strategy.OR)
@@ -104,7 +104,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion(EnumCriterionCompOres.SAND.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockSandDouble.get()))
                     .addCriterion(EnumCriterionCompOres.TUFF.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockTuffDouble.get()))
                     .parent(craftCompressed)
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/craftdouble"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"craftdouble"));
             var craftTriple = Advancement.Builder.advancement()
                     .display(BlockList.blockGoldTriple.get(),Component.translatable("compressedores.crafttriple"),Component.translatable("compressedores.crafttriple.desc"),null, AdvancementType.TASK,true,true,false)
                     .requirements(AdvancementRequirements.Strategy.OR)
@@ -133,7 +133,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion(EnumCriterionCompOres.SAND.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockSandTriple.get()))
                     .addCriterion(EnumCriterionCompOres.TUFF.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockTuffTriple.get()))
                     .parent(craftDouble)
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/crafttriple"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"crafttriple"));
             var craftQuadruple = Advancement.Builder.advancement()
                     .display(BlockList.blockGoldQuadruple.get(),Component.translatable("compressedores.craftquadruple"),Component.translatable("compressedores.craftquadruple.desc"),null,AdvancementType.TASK,true,true,false)
                     .requirements(AdvancementRequirements.Strategy.OR)
@@ -162,7 +162,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion(EnumCriterionCompOres.SAND.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockSandQuadruple.get()))
                     .addCriterion(EnumCriterionCompOres.TUFF.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockTuffQuadruple.get()))
                     .parent(craftTriple)
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/craftquadruple"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"craftquadruple"));
             var craftQuintuple = Advancement.Builder.advancement()
                     .display(BlockList.blockGoldQuintuple.get(),Component.translatable("compressedores.craftquintuple"),Component.translatable("compressedores.craftquintuple.desc"),null,AdvancementType.CHALLENGE,true,true,false)
                     .requirements(AdvancementRequirements.Strategy.OR)
@@ -191,7 +191,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion(EnumCriterionCompOres.SAND.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockSandQuintuple.get()))
                     .addCriterion(EnumCriterionCompOres.TUFF.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockTuffQuintuple.get()))
                     .parent(craftQuadruple)
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/craftquintuple"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"craftquintuple"));
             var craftSextuple = Advancement.Builder.advancement()
                     .display(BlockList.blockGoldSextuple.get(),Component.translatable("compressedores.craftsextuple"),Component.translatable("compressedores.craftsextuple.desc"),null,AdvancementType.CHALLENGE,true,true,false)
                     .requirements(AdvancementRequirements.Strategy.OR)
@@ -220,7 +220,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion(EnumCriterionCompOres.SAND.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockSandSextuple.get()))
                     .addCriterion(EnumCriterionCompOres.TUFF.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockTuffSextuple.get()))
                     .parent(craftQuintuple)
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/craftsextuple"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"craftsextuple"));
             var craftSeptuple = Advancement.Builder.advancement()
                     .display(BlockList.blockGoldSeptuple.get(),Component.translatable("compressedores.craftseptuple"),Component.translatable("compressedores.craftseptuple.desc"),null,AdvancementType.CHALLENGE,true,true,false)
                     .requirements(AdvancementRequirements.Strategy.OR)
@@ -249,7 +249,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion(EnumCriterionCompOres.SAND.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockSandSeptuple.get()))
                     .addCriterion(EnumCriterionCompOres.TUFF.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockTuffSeptuple.get()))
                     .parent(craftSextuple)
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/craftseptuple"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"craftseptuple"));
             var craftOctuple = Advancement.Builder.advancement()
                     .display(BlockList.blockGoldOctuple.get(),Component.translatable("compressedores.craftoctuple"),Component.translatable("compressedores.craftoctuple.desc"),null,AdvancementType.GOAL,true,true,false)
                     .requirements(AdvancementRequirements.Strategy.OR)
@@ -278,7 +278,7 @@ public class CompOresAdvancementProvider extends AdvancementProvider
                     .addCriterion(EnumCriterionCompOres.SAND.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockSandOctuple.get()))
                     .addCriterion(EnumCriterionCompOres.TUFF.getString(), InventoryChangeTrigger.TriggerInstance.hasItems(BlockList.blockTuffOctuple.get()))
                     .parent(craftSeptuple)
-                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"compressedores/craftoctuple"));
+                    .save(output,Identifier.fromNamespaceAndPath(ModInfo.MOD_ID,"craftoctuple"));
         }
     }
 }

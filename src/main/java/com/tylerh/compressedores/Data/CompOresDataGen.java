@@ -1,6 +1,7 @@
 package com.tylerh.compressedores.Data;
 
 import com.tylerh.compressedores.Data.Advancements.CompOresAdvancementProvider;
+import com.tylerh.compressedores.Data.Lang.CompOreLangProvider;
 import com.tylerh.compressedores.Data.Loot_Tables.CompOresLootTableProvider;
 import com.tylerh.compressedores.Data.Models.CompOresModelProvider;
 import com.tylerh.compressedores.Data.Recipes.CompOresRecipeProvider;
@@ -29,5 +30,6 @@ public class CompOresDataGen
         generator.addProvider(true,new LootTableProvider(output, Collections.emptySet(), List.of(new LootTableProvider.SubProviderEntry(CompOresLootTableProvider::new, LootContextParamSets.BLOCK)),provider));
         generator.addProvider(true,new CompOresRecipeProvider.Runner(output,provider));
         generator.addProvider(true,new CompOresAdvancementProvider(output,provider));
+        generator.addProvider(true,new CompOreLangProvider(output));
     }
 }

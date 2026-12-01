@@ -1,11 +1,11 @@
 {
-  "parent": "compressedores:compressedores/craftsextuple",
+  "parent": "compressedores:craftquadruple",
   "criteria": {
     "amethyst": {
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockamethyst.septuple"
+            "items": "compressedores:blockamethyst.quintuple"
           }
         ]
       },
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockandesite.septuple"
+            "items": "compressedores:blockandesite.quintuple"
           }
         ]
       },
@@ -25,7 +25,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockbasalt.septuple"
+            "items": "compressedores:blockbasalt.quintuple"
           }
         ]
       },
@@ -35,7 +35,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockblackstone.septuple"
+            "items": "compressedores:blockblackstone.quintuple"
           }
         ]
       },
@@ -45,7 +45,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcalcite.septuple"
+            "items": "compressedores:blockcalcite.quintuple"
           }
         ]
       },
@@ -55,7 +55,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockclay.septuple"
+            "items": "compressedores:blockclay.quintuple"
           }
         ]
       },
@@ -65,7 +65,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcoal.septuple"
+            "items": "compressedores:blockcoal.quintuple"
           }
         ]
       },
@@ -75,7 +75,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcobble.septuple"
+            "items": "compressedores:blockcobble.quintuple"
           }
         ]
       },
@@ -85,7 +85,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdeepslatecobble.septuple"
+            "items": "compressedores:blockdeepslatecobble.quintuple"
           }
         ]
       },
@@ -95,7 +95,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdiamond.septuple"
+            "items": "compressedores:blockdiamond.quintuple"
           }
         ]
       },
@@ -105,7 +105,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdiorite.septuple"
+            "items": "compressedores:blockdiorite.quintuple"
           }
         ]
       },
@@ -115,7 +115,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdirt.septuple"
+            "items": "compressedores:blockdirt.quintuple"
           }
         ]
       },
@@ -125,7 +125,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockemerald.septuple"
+            "items": "compressedores:blockemerald.quintuple"
           }
         ]
       },
@@ -135,7 +135,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockendstone.septuple"
+            "items": "compressedores:blockendstone.quintuple"
           }
         ]
       },
@@ -145,7 +145,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgold.septuple"
+            "items": "compressedores:blockgold.quintuple"
           }
         ]
       },
@@ -155,7 +155,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgranite.septuple"
+            "items": "compressedores:blockgranite.quintuple"
           }
         ]
       },
@@ -165,7 +165,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgravel.septuple"
+            "items": "compressedores:blockgravel.quintuple"
           }
         ]
       },
@@ -175,7 +175,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockiron.septuple"
+            "items": "compressedores:blockiron.quintuple"
           }
         ]
       },
@@ -185,7 +185,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocklapis.septuple"
+            "items": "compressedores:blocklapis.quintuple"
           }
         ]
       },
@@ -195,7 +195,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocknetherrack.septuple"
+            "items": "compressedores:blocknetherrack.quintuple"
           }
         ]
       },
@@ -205,7 +205,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockquartz.septuple"
+            "items": "compressedores:blockquartz.quintuple"
           }
         ]
       },
@@ -215,7 +215,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockredstone.septuple"
+            "items": "compressedores:blockredstone.quintuple"
           }
         ]
       },
@@ -225,7 +225,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocksand.septuple"
+            "items": "compressedores:blocksand.quintuple"
           }
         ]
       },
@@ -235,7 +235,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocktuff.septuple"
+            "items": "compressedores:blocktuff.quintuple"
           }
         ]
       },
@@ -244,14 +244,14 @@
   },
   "display": {
     "description": {
-      "translate": "compressedores.craftseptuple.desc"
+      "translate": "compressedores.craftquintuple.desc"
     },
     "frame": "challenge",
     "icon": {
-      "id": "compressedores:blockgold.septuple"
+      "id": "compressedores:blockgold.quintuple"
     },
     "title": {
-      "translate": "compressedores.craftseptuple"
+      "translate": "compressedores.craftquintuple"
     }
   },
   "requirements": [
