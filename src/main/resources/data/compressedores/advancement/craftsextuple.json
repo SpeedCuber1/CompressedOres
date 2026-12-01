@@ -1,5 +1,5 @@
 {
-  "parent": "compressedores:compressedores/craftquintuple",
+  "parent": "compressedores:craftquintuple",
   "criteria": {
     "amethyst": {
       "conditions": {

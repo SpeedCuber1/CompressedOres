@@ -1,11 +1,11 @@
 {
-  "parent": "compressedores:compressedores/craftseptuple",
+  "parent": "compressedores:craftsextuple",
   "criteria": {
     "amethyst": {
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockamethyst.octuple"
+            "items": "compressedores:blockamethyst.septuple"
           }
         ]
       },
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockandesite.octuple"
+            "items": "compressedores:blockandesite.septuple"
           }
         ]
       },
@@ -25,7 +25,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockbasalt.octuple"
+            "items": "compressedores:blockbasalt.septuple"
           }
         ]
       },
@@ -35,7 +35,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockblackstone.octuple"
+            "items": "compressedores:blockblackstone.septuple"
           }
         ]
       },
@@ -45,7 +45,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcalcite.octuple"
+            "items": "compressedores:blockcalcite.septuple"
           }
         ]
       },
@@ -55,7 +55,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockclay.octuple"
+            "items": "compressedores:blockclay.septuple"
           }
         ]
       },
@@ -65,7 +65,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcoal.octuple"
+            "items": "compressedores:blockcoal.septuple"
           }
         ]
       },
@@ -75,7 +75,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcobble.octuple"
+            "items": "compressedores:blockcobble.septuple"
           }
         ]
       },
@@ -85,7 +85,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdeepslatecobble.octuple"
+            "items": "compressedores:blockdeepslatecobble.septuple"
           }
         ]
       },
@@ -95,7 +95,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdiamond.octuple"
+            "items": "compressedores:blockdiamond.septuple"
           }
         ]
       },
@@ -105,7 +105,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdiorite.octuple"
+            "items": "compressedores:blockdiorite.septuple"
           }
         ]
       },
@@ -115,7 +115,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdirt.octuple"
+            "items": "compressedores:blockdirt.septuple"
           }
         ]
       },
@@ -125,7 +125,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockemerald.octuple"
+            "items": "compressedores:blockemerald.septuple"
           }
         ]
       },
@@ -135,7 +135,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockendstone.octuple"
+            "items": "compressedores:blockendstone.septuple"
           }
         ]
       },
@@ -145,7 +145,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgold.octuple"
+            "items": "compressedores:blockgold.septuple"
           }
         ]
       },
@@ -155,7 +155,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgranite.octuple"
+            "items": "compressedores:blockgranite.septuple"
           }
         ]
       },
@@ -165,7 +165,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgravel.octuple"
+            "items": "compressedores:blockgravel.septuple"
           }
         ]
       },
@@ -175,7 +175,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockiron.octuple"
+            "items": "compressedores:blockiron.septuple"
           }
         ]
       },
@@ -185,7 +185,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocklapis.octuple"
+            "items": "compressedores:blocklapis.septuple"
           }
         ]
       },
@@ -195,7 +195,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocknetherrack.octuple"
+            "items": "compressedores:blocknetherrack.septuple"
           }
         ]
       },
@@ -205,7 +205,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockquartz.octuple"
+            "items": "compressedores:blockquartz.septuple"
           }
         ]
       },
@@ -215,7 +215,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockredstone.octuple"
+            "items": "compressedores:blockredstone.septuple"
           }
         ]
       },
@@ -225,7 +225,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocksand.octuple"
+            "items": "compressedores:blocksand.septuple"
           }
         ]
       },
@@ -235,7 +235,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocktuff.octuple"
+            "items": "compressedores:blocktuff.septuple"
           }
         ]
       },
@@ -244,14 +244,14 @@
   },
   "display": {
     "description": {
-      "translate": "compressedores.craftoctuple.desc"
+      "translate": "compressedores.craftseptuple.desc"
     },
-    "frame": "goal",
+    "frame": "challenge",
     "icon": {
-      "id": "compressedores:blockgold.octuple"
+      "id": "compressedores:blockgold.septuple"
     },
     "title": {
-      "translate": "compressedores.craftoctuple"
+      "translate": "compressedores.craftseptuple"
     }
   },
   "requirements": [

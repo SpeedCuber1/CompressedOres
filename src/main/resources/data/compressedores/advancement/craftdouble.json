@@ -1,11 +1,11 @@
 {
-  "parent": "compressedores:compressedores/craftquadruple",
+  "parent": "compressedores:craftcompressed",
   "criteria": {
     "amethyst": {
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockamethyst.quintuple"
+            "items": "compressedores:blockamethyst.double"
           }
         ]
       },
@@ -15,7 +15,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockandesite.quintuple"
+            "items": "compressedores:blockandesite.double"
           }
         ]
       },
@@ -25,7 +25,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockbasalt.quintuple"
+            "items": "compressedores:blockbasalt.double"
           }
         ]
       },
@@ -35,7 +35,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockblackstone.quintuple"
+            "items": "compressedores:blockblackstone.double"
           }
         ]
       },
@@ -45,7 +45,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcalcite.quintuple"
+            "items": "compressedores:blockcalcite.double"
           }
         ]
       },
@@ -55,7 +55,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockclay.quintuple"
+            "items": "compressedores:blockclay.double"
           }
         ]
       },
@@ -65,7 +65,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcoal.quintuple"
+            "items": "compressedores:blockcoal.double"
           }
         ]
       },
@@ -75,7 +75,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockcobble.quintuple"
+            "items": "compressedores:blockcobble.double"
           }
         ]
       },
@@ -85,7 +85,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdeepslatecobble.quintuple"
+            "items": "compressedores:blockdeepslatecobble.double"
           }
         ]
       },
@@ -95,7 +95,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdiamond.quintuple"
+            "items": "compressedores:blockdiamond.double"
           }
         ]
       },
@@ -105,7 +105,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdiorite.quintuple"
+            "items": "compressedores:blockdiorite.double"
           }
         ]
       },
@@ -115,7 +115,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockdirt.quintuple"
+            "items": "compressedores:blockdirt.double"
           }
         ]
       },
@@ -125,7 +125,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockemerald.quintuple"
+            "items": "compressedores:blockemerald.double"
           }
         ]
       },
@@ -135,7 +135,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockendstone.quintuple"
+            "items": "compressedores:blockendstone.double"
           }
         ]
       },
@@ -145,7 +145,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgold.quintuple"
+            "items": "compressedores:blockgold.double"
           }
         ]
       },
@@ -155,7 +155,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgranite.quintuple"
+            "items": "compressedores:blockgranite.double"
           }
         ]
       },
@@ -165,7 +165,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockgravel.quintuple"
+            "items": "compressedores:blockgravel.double"
           }
         ]
       },
@@ -175,7 +175,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockiron.quintuple"
+            "items": "compressedores:blockiron.double"
           }
         ]
       },
@@ -185,7 +185,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocklapis.quintuple"
+            "items": "compressedores:blocklapis.double"
           }
         ]
       },
@@ -195,7 +195,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocknetherrack.quintuple"
+            "items": "compressedores:blocknetherrack.double"
           }
         ]
       },
@@ -205,7 +205,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockquartz.quintuple"
+            "items": "compressedores:blockquartz.double"
           }
         ]
       },
@@ -215,7 +215,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blockredstone.quintuple"
+            "items": "compressedores:blockredstone.double"
           }
         ]
       },
@@ -225,7 +225,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocksand.quintuple"
+            "items": "compressedores:blocksand.double"
           }
         ]
       },
@@ -235,7 +235,7 @@
       "conditions": {
         "items": [
           {
-            "items": "compressedores:blocktuff.quintuple"
+            "items": "compressedores:blocktuff.double"
           }
         ]
       },
@@ -244,14 +244,13 @@
   },
   "display": {
     "description": {
-      "translate": "compressedores.craftquintuple.desc"
+      "translate": "compressedores.craftdouble.desc"
     },
-    "frame": "challenge",
     "icon": {
-      "id": "compressedores:blockgold.quintuple"
+      "id": "compressedores:blockgold.double"
     },
     "title": {
-      "translate": "compressedores.craftquintuple"
+      "translate": "compressedores.craftdouble"
     }
   },
   "requirements": [
