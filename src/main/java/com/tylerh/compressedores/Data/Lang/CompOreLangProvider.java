@@ -204,8 +204,7 @@ public class CompOreLangProvider extends LanguageProvider
     }
     private void createKey(String key,String name,String description)
     {
-        String display = key + ".desc";
         add(key,name);
-        add(display,description);
+        add(key + ".desc",description);
     }
 }
