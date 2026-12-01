@@ -2,7 +2,6 @@ package com.tylerh.compressedores;
 
 import com.tylerh.compressedores.Init.InitBlocks;
 import com.tylerh.compressedores.Util.*;
-import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
